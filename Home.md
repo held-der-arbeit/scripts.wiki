@@ -69,3 +69,7 @@ Verification of sshd_config changes using `nmap --script ssh2-enum-algos`:
 |       none
 |_      zlib@openssh.com
 ```
+
+# dosbox with debugger
+
+To successfully compile dosbox with debug support `dosbox-0.74/include/dos_inc.h` needs the following include statement: `#include <stddef.h>`
